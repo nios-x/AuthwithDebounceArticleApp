@@ -1,0 +1,1 @@
+export const WEBURL = "http://localhost:3000"
